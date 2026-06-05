@@ -1,0 +1,95 @@
+[
+  {
+    "id": "seed-001",
+    "createdAt": "2026-06-01T10:00:00.000Z",
+    "status": "ready",
+    "followUpStatus": "new",
+    "answers": [
+      {
+        "questionId": "q1",
+        "question": "How many years of experience do you have in your trade?",
+        "expectedAnswer": "3+ years in trade, preferably 5+",
+        "answer": "6 years of residential HVAC service and installation."
+      },
+      {
+        "questionId": "q2",
+        "question": "Do you hold an active trade license?",
+        "expectedAnswer": "Yes, active state trade license",
+        "answer": "Yes, TX-HVAC-48291, active and in good standing."
+      },
+      {
+        "questionId": "q3",
+        "question": "Describe the type of work you have done recently.",
+        "expectedAnswer": "Residential or commercial work relevant to the role",
+        "answer": "Split systems, heat pumps, ductwork. EPA 608 certified. Carrier and Trane units."
+      },
+      {
+        "questionId": "q4",
+        "question": "When can you start?",
+        "expectedAnswer": "Within 2 weeks, full-time availability",
+        "answer": "Immediately — available full-time."
+      }
+    ],
+    "analysis": {
+      "summary": "6-year residential HVAC technician with active trade license and strong troubleshooting experience.",
+      "fitScore": 84,
+      "strengths": [
+        "Active HVAC license on file",
+        "6 years residential HVAC experience",
+        "EPA 608 certified",
+        "Immediate availability"
+      ],
+      "concerns": [
+        "No commercial HVAC experience mentioned"
+      ],
+      "recommendation": "SCREEN_NOW",
+      "recommendationLabel": "Move to screening interview"
+    }
+  },
+  {
+    "id": "seed-002",
+    "createdAt": "2026-06-02T14:30:00.000Z",
+    "status": "ready",
+    "followUpStatus": "contacted",
+    "answers": [
+      {
+        "questionId": "q1",
+        "question": "How many years of experience do you have in your trade?",
+        "expectedAnswer": "3+ years in trade, preferably 5+",
+        "answer": "2 years as a plumbing apprentice."
+      },
+      {
+        "questionId": "q2",
+        "question": "Do you hold an active trade license?",
+        "expectedAnswer": "Yes, active state trade license",
+        "answer": "Not yet — studying for journeyman license."
+      },
+      {
+        "questionId": "q3",
+        "question": "Describe the type of work you have done recently.",
+        "expectedAnswer": "Residential or commercial work relevant to the role",
+        "answer": "Residential drain cleaning, fixture installs, basic pipe repair."
+      },
+      {
+        "questionId": "q4",
+        "question": "When can you start?",
+        "expectedAnswer": "Within 2 weeks, full-time availability",
+        "answer": "Within 2 weeks."
+      }
+    ],
+    "analysis": {
+      "summary": "Early-career plumbing apprentice with residential experience but no active license yet.",
+      "fitScore": 58,
+      "strengths": [
+        "Hands-on residential plumbing experience",
+        "Pursuing journeyman license"
+      ],
+      "concerns": [
+        "No active plumbing license",
+        "Only 2 years experience"
+      ],
+      "recommendation": "HOLD",
+      "recommendationLabel": "Hold — needs more info"
+    }
+  }
+]
